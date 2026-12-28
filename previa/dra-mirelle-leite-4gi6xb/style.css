@@ -548,6 +548,13 @@ footer a:not(.btn):hover{color:var(--accent-light)}
   [data-assemble]{transform:none!important;opacity:1!important;transition:none}
   .flip-inner{transition:transform .5s ease}
   .hero-place{display:none}
+  /* 28/12: foto visível assim que abre o link (pedido da doutora) */
+  .hero{padding-top:74px}
+  .hero-logo{width:min(200px,52vw);margin-bottom:12px}
+  .hero-crm{margin-bottom:10px}
+  .hero h1{margin-bottom:8px}
+  .hero-cta{margin-top:10px}
+  .hero-photo{margin-top:18px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
