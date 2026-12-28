@@ -547,6 +547,7 @@ footer a:not(.btn):hover{color:var(--accent-light)}
   [data-shine]::before{display:none}
   [data-assemble]{transform:none!important;opacity:1!important;transition:none}
   .flip-inner{transition:transform .5s ease}
+  .hero-place{display:none}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
